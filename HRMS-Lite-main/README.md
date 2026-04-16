@@ -1,5 +1,8 @@
 # HRMS Lite - Human Resource Management System
 
+## Author
+Deeksha Gururaja
+
 A lightweight HR Management System that allows an admin to manage employee records and track daily attendance.
 
 ## Live Demo
